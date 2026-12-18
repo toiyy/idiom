@@ -82,7 +82,8 @@ describe('ホーム画面', () => {
   it('サブカテゴリを持たないカテゴリがフラットに並ぶ', () => {
     render(<App />);
     const flatGrid = document.querySelector('.card .category-list');
-    expect(flatGrid?.querySelectorAll('.category')).toHaveLength(19);
+    expect(flatGrid?.querySelectorAll('.category')).toHaveLength(20);
+    expect(screen.getByRole('button', { name: '文法特急 126 問' })).toBeInTheDocument();
   });
 
   it('2 段グループになるのは語彙と難問とロジカル英文法と模試だけ', () => {

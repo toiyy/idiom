@@ -114,8 +114,8 @@ describe('同梱データ', () => {
       questions.map((q) => q.category).filter((c) => c !== '語彙' && c !== '難問' && c !== '模試'),
     );
     for (const c of ruleBased) {
-      // ロジカル英文法は別教材で、章ごとの解説を後回しにしている
-      if (c === 'ロジカル英文法') continue;
+      // 取り込み教材のカテゴリ全体には解説を用意していない
+      if (c === 'ロジカル英文法' || c === '文法特急') continue;
       expect(findGuide(c), `${c} の解説がない`).toBeDefined();
     }
     // ロジカル英文法は品詞章の解説だけ先に用意した（他の章は後回し）

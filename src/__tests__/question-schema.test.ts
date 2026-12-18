@@ -83,9 +83,9 @@ describe('同梱データ', () => {
     expect(result.success).toBe(true);
   });
 
-  it('23 カテゴリすべてに 8 問以上ある', () => {
+  it('24 カテゴリすべてに 8 問以上ある', () => {
     const categories = listCategories(questions);
-    expect(categories).toHaveLength(23);
+    expect(categories).toHaveLength(24);
     // フェーズ4 で薄いカテゴリを解消したので、以後 8 問を下限として維持する
     for (const c of categories) {
       expect(c.total, `${c.category} の問題数`).toBeGreaterThanOrEqual(8);
@@ -93,7 +93,10 @@ describe('同梱データ', () => {
   });
 
   it('サブカテゴリを持たないカテゴリの問題数が揃っている', () => {
-    const flat = listCategories(questions).filter((c) => c.subcategories.length === 0);
+    // 文法特急は単独の取り込み教材なので、既存文法カテゴリの配分とは分けて確認する
+    const flat = listCategories(questions).filter(
+      (c) => c.subcategories.length === 0 && c.category !== '文法特急',
+    );
     expect(flat).toHaveLength(19);
     for (const c of flat) {
       // 準動詞 45 / 品詞識別 45 / 関係詞 30 は複数分野を 1 カテゴリにまとめたもの
