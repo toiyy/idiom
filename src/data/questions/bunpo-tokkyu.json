@@ -68,7 +68,12 @@
     "answerIndex": 1,
     "explanation": "時の接続詞・過去完了。正答：had nearly finished",
     "translation": "プレゼンテーションがほぼ終わると、人々は出口へ向かい始めました。",
-    "tags": ["時の接続詞・過去完了", "完成英文から推定"]
+    "tags": ["時の接続詞・過去完了", "完成英文から推定"],
+    "choiceNotes": {
+      "has nearly finish": "has の後で完了形を作るには過去分詞 finished が必要。finish は原形なので、この形は成立しない。",
+      "nearly finishing": "finishing は現在分詞。Once the presentation nearly finishing では節の述語動詞がなく、時を表す節にならない。",
+      "had nearly finishing": "完了形の had の後には過去分詞 finished が必要。進行形なら had been finishing のように been も必要になる。"
+    }
   },
   {
     "id": "p5-bunpo-tokkyu-007",
@@ -84,7 +89,12 @@
     "answerIndex": 1,
     "explanation": "現在完了進行形・目的の不定詞。正答：have been repairing",
     "translation": "私たちのボランティアは、地元の家族に移動手段を提供するため、最近、寄付された自転車の修理を続けています。",
-    "tags": ["現在完了進行形・目的の不定詞", "完成英文から推定"]
+    "tags": ["現在完了進行形・目的の不定詞", "完成英文から推定"],
+    "choiceNotes": {
+      "having repaired": "having repaired は完了分詞の形で、単独では主語 Our volunteers の述語にならない。この文には別の述語動詞がない。",
+      "has been repairing": "主語 Our volunteers は複数なので、現在完了の助動詞は has ではなく have にする。",
+      "have been repaired": "have been repaired は「修理された」という受動態。修理するのは volunteers、修理されるのは後ろの donated bicycles なので、主語と目的語の関係が合わない。"
+    }
   },
   {
     "id": "p5-bunpo-tokkyu-008",
@@ -106,7 +116,12 @@
     "answerIndex": 0,
     "explanation": "未来受動態・関係詞節・時の副詞節。正答：arrive",
     "translation": "式典が始まる前に到着した来場者には引換券が配布されます。",
-    "tags": ["未来受動態・関係詞節・時の副詞節", "完成英文から推定"]
+    "tags": ["未来受動態・関係詞節・時の副詞節", "完成英文から推定"],
+    "choiceNotes": {
+      "arrives": "who の先行詞 guests は複数。その人々を主語とする動詞に、三人称単数の -s は付けない。",
+      "will arriving": "助動詞 will の直後には動詞の原形が必要。will arriving という形にはできない。進行形なら will be arriving になる。",
+      "arriving": "who に続く関係詞節には述語動詞が必要。arriving だけでは述語にならず、who arriving とは言えない。"
+    }
   },
   {
     "id": "p5-bunpo-tokkyu-010",
@@ -150,7 +165,12 @@
     "answerIndex": 2,
     "explanation": "It is 形容詞 for 人 to do。正答：to practice",
     "translation": "新人技術者が顧客の機器を扱う前に故障した機器で練習するのは一般的です。",
-    "tags": ["It is 形容詞 for 人 to do", "完成英文から推定"]
+    "tags": ["It is 形容詞 for 人 to do", "完成英文から推定"],
+    "choiceNotes": {
+      "to practicing": "It is common for 人 to do の to は不定詞の印なので、その後には動詞原形 practice が必要。practicing は置けない。",
+      "practiced": "この構文では for new technicians が不定詞の意味上の主語になる。過去形・過去分詞 practiced では「技術者が練習すること」を表せない。",
+      "practice": "It is common for 人 to do の構文に必要な to がない。ここは原形不定詞を使う位置ではない。"
+    }
   },
   {
     "id": "p5-bunpo-tokkyu-014",
@@ -183,7 +203,12 @@
     "answerIndex": 2,
     "explanation": "unless＋節・進行形の受動態。正答：being used",
     "translation": "はい、撮影に使われていなければ、午前中はずっと利用できます。",
-    "tags": ["unless＋節・進行形の受動態", "完成英文から推定"]
+    "tags": ["unless＋節・進行形の受動態", "完成英文から推定"],
+    "choiceNotes": {
+      "been using": "直前が is なので is been using になり、助動詞の組み合わせが成立しない。完了進行形なら has been using だが、ここでは主語が「使われる」受動の関係。",
+      "be used": "is be used では be動詞の原形が is の直後に重なる。進行形の受動態は is being used とする。",
+      "being use": "being の後で受動態を作るには過去分詞 used が必要。原形 use では受動態にならない。"
+    }
   },
   {
     "id": "p5-bunpo-tokkyu-017",
@@ -194,7 +219,12 @@
     "answerIndex": 3,
     "explanation": "would＋動詞原形・名詞を目的語に取る動詞。正答：require",
     "translation": "急激な値上がりがあれば、配送日程と輸送予算の変更が必要になるでしょう。",
-    "tags": ["would＋動詞原形・名詞を目的語に取る動詞", "完成英文から推定"]
+    "tags": ["would＋動詞原形・名詞を目的語に取る動詞", "完成英文から推定"],
+    "choiceNotes": {
+      "requiring": "助動詞 would の直後は動詞原形。現在分詞 requiring は直接置けない。",
+      "required": "助動詞 would の直後は動詞原形。過去形・過去分詞 required は直接置けない。",
+      "requires": "would の後では主語が単数でも動詞に -s を付けない。三人称単数形 requires ではなく原形が必要。"
+    }
   },
   {
     "id": "p5-bunpo-tokkyu-018",
@@ -249,7 +279,12 @@
     "answerIndex": 2,
     "explanation": "名詞修飾の形容詞・分詞。正答：registered",
     "translation": "地域全体へのサービス提供と登録ユーザー1万人という目標に近づいています。",
-    "tags": ["名詞修飾の形容詞・分詞", "完成英文から推定"]
+    "tags": ["名詞修飾の形容詞・分詞", "完成英文から推定"],
+    "choiceNotes": {
+      "register": "register はここでは「登録する」という動詞。users を「登録済みの」と修飾するには、受動・完了の意味を持つ過去分詞が必要。",
+      "registration": "registration は「登録」という名詞。registration users では「登録済みの利用者」という意味にならない。名詞を前に置けば常に形容詞の代わりになるわけではない。",
+      "registers": "registers は動詞の三人称単数形、または「登録簿」などの複数名詞。利用者が登録済みであることを表す修飾語にはならない。"
+    }
   },
   {
     "id": "p5-bunpo-tokkyu-023",
@@ -293,7 +328,12 @@
     "answerIndex": 3,
     "explanation": "複合形容詞 数詞＋単数名詞。正答：six-month",
     "translation": "仕入れ先は、あなたに確認してもらうための6か月契約書を用意しました。",
-    "tags": ["複合形容詞 数詞＋単数名詞", "完成英文から推定"]
+    "tags": ["複合形容詞 数詞＋単数名詞", "完成英文から推定"],
+    "choiceNotes": {
+      "six months": "six months は期間を表す名詞句。そのまま agreement の前に置くのではなく、six-month のようにハイフンで結び、month を単数形にする。",
+      "six monthly": "monthly は「毎月の」という意味で、six monthly agreement では「6か月の契約」を表せない。期間を示す数詞＋単数名詞の形が必要。",
+      "six-months": "数詞と名詞で名詞の前に複合形容詞を作るとき、単位の名詞は単数形にする。six-months では months の -s が不要。"
+    }
   },
   {
     "id": "p5-bunpo-tokkyu-027",
@@ -315,7 +355,12 @@
     "answerIndex": 3,
     "explanation": "one of the＋最上級＋複数名詞。正答：vehicles",
     "translation": "何人かの評論家は、それを現在手に入る最も実用的な都市向けの乗り物の一つだと考えています。",
-    "tags": ["one of the＋最上級＋複数名詞", "完成英文から推定"]
+    "tags": ["one of the＋最上級＋複数名詞", "完成英文から推定"],
+    "choiceNotes": {
+      "vehicle's": "vehicle's は所有格で「乗り物の」という形。ここでは one of が指す集団の複数名詞が必要で、所有格を置く位置ではない。",
+      "vehicle": "one of は「複数のもののうちの一つ」。one 自体は単数でも、of の後で集合を表す vehicle は複数形にする。",
+      "vehicular": "vehicular は「乗り物の」という形容詞。one of the most practical urban の後には、比較対象となるものを表す複数名詞が必要。"
+    }
   },
   {
     "id": "p5-bunpo-tokkyu-029",
@@ -326,7 +371,12 @@
     "answerIndex": 3,
     "explanation": "最初の～・形容詞の後置修飾。正答：available",
     "translation": "明日の朝の便で、最初に空きが見つかった席を予約するようにしてください。",
-    "tags": ["最初の～・形容詞の後置修飾", "完成英文から推定"]
+    "tags": ["最初の～・形容詞の後置修飾", "完成英文から推定"],
+    "choiceNotes": {
+      "avail": "avail は動詞、または「役に立つこと」などを表す名詞。seat を「空いている」と説明する形容詞にはならない。",
+      "availably": "availably は副詞の形。ここは seat が利用可能であることを説明する位置なので、形容詞が必要。",
+      "availability": "availability は「利用できること・空き状況」という名詞。seat availability なら名詞句になるが、the first seat を後ろから「空いている」と修飾する形にはならない。"
+    }
   },
   {
     "id": "p5-bunpo-tokkyu-030",
@@ -392,7 +442,12 @@
     "answerIndex": 3,
     "explanation": "Not onlyの文頭による倒置。正答：has it reduced",
     "translation": "それは待ち時間を短縮しただけでなく、看護師間の意思疎通も改善しました。",
-    "tags": ["Not onlyの文頭による倒置", "完成英文から推定"]
+    "tags": ["Not onlyの文頭による倒置", "完成英文から推定"],
+    "choiceNotes": {
+      "has it reducing": "has を使って完了形にするなら過去分詞 reduced が必要。has it reducing では完了形も進行形も成立しない。",
+      "it reduced": "Not only が節の先頭に出るこの構文では、助動詞を主語の前に出す倒置が必要。過去形で言うなら did it reduce となり、it reduced の語順にはしない。",
+      "it has reduced": "現在完了の形自体は正しいが、文頭の Not only に伴う倒置がない。has を主語 it の前に出す必要がある。"
+    }
   },
   {
     "id": "p5-bunpo-tokkyu-036",
@@ -480,7 +535,12 @@
     "answerIndex": 3,
     "explanation": "使役動詞 have＋人＋動詞原形。正答：check",
     "translation": "ディレクターは、放送が始まる前にすべてのマイクを点検するよう彼らに指示しました。",
-    "tags": ["使役動詞 have＋人＋動詞原形", "完成英文から推定"]
+    "tags": ["使役動詞 have＋人＋動詞原形", "完成英文から推定"],
+    "choiceNotes": {
+      "to check": "使役の have＋人＋動詞原形の構文では to を付けない。「彼らに点検させた」は had them check とする。",
+      "checking": "文法的に不正解とは断定できない。have＋人＋-ing も成立し、「点検作業をさせていた」という進行中の行為を表せる。想定解 check は点検という行為全体に着目するが、この文だけでは checking を完全には除外できない。",
+      "checked": "点検するのは them、点検されるのは every microphone。had them checked だと「彼らを点検してもらった」という受動の関係になり、後ろの every microphone とつながらない。"
+    }
   },
   {
     "id": "p5-bunpo-tokkyu-044",
@@ -502,7 +562,12 @@
     "answerIndex": 1,
     "explanation": "since＋理由を表す節・現在完了。正答：since",
     "translation": "これほど小型の設計を備えたものはほかにないため、需要は高いままです。",
-    "tags": ["since＋理由を表す節・現在完了", "完成英文から推定"]
+    "tags": ["since＋理由を表す節・現在完了", "完成英文から推定"],
+    "choiceNotes": {
+      "due to": "due to は前置詞句なので、後ろには名詞句が必要。there is を含む節をそのまま続けることはできない。",
+      "during": "during は前置詞で、during the meeting のように名詞句を取る。there is を含む節は続けられない。",
+      "despite": "despite は前置詞で、後ろには名詞句や動名詞が必要。節を使うなら despite the fact that ... のような形にする。"
+    }
   },
   {
     "id": "p5-bunpo-tokkyu-046",
@@ -535,7 +600,12 @@
     "answerIndex": 3,
     "explanation": "副詞＋形容詞・省略された関係代名詞・both of。正答：exceptionally",
     "translation": "必要な食事の数が非常に多いため、両社は価格を下げることに同意しました。",
-    "tags": ["副詞＋形容詞・省略された関係代名詞・both of", "完成英文から推定"]
+    "tags": ["副詞＋形容詞・省略された関係代名詞・both of", "完成英文から推定"],
+    "choiceNotes": {
+      "exceptional": "exceptional は形容詞。ここでは「数」が並外れているというより、high の程度を「非常に」と強める位置なので、形容詞を修飾する副詞が必要。",
+      "exception": "exception は「例外」という名詞。後ろの high の程度を修飾する働きはない。",
+      "except": "except は「〜を除いて」という前置詞など。high を「非常に」と強める意味・働きはない。"
+    }
   },
   {
     "id": "p5-bunpo-tokkyu-049",
@@ -562,7 +632,12 @@
     "answerIndex": 1,
     "explanation": "未来完了 will have＋過去分詞。正答：will have completed",
     "translation": "このペースで作業を続ければ、8月末までに3つの階すべての作業を終えているでしょう。",
-    "tags": ["未来完了 will have＋過去分詞", "完成英文から推定"]
+    "tags": ["未来完了 will have＋過去分詞", "完成英文から推定"],
+    "choiceNotes": {
+      "will have complete": "未来完了は will have＋過去分詞。complete は原形なので、have complete では完了形を作れない。",
+      "will having completed": "助動詞 will の直後には原形 have が必要。having は直接置けない。",
+      "will have completing": "完了形の have の後には過去分詞 completed が必要。進行の意味を加えるなら will have been completing のように been も必要。"
+    }
   },
   {
     "id": "p5-bunpo-tokkyu-051",
@@ -573,7 +648,12 @@
     "answerIndex": 3,
     "explanation": "形容詞 certain＋that節。正答：confident",
     "translation": "彼女は、それによって取引上のミスが大幅に減ると確信しています。",
-    "tags": ["形容詞 certain＋that節", "完成英文から推定"]
+    "tags": ["形容詞 certain＋that節", "完成英文から推定"],
+    "choiceNotes": {
+      "confidently": "She's はここでは She is。be動詞の補語として彼女の確信を表すには形容詞が必要で、副詞 confidently だけでは補語にならない。",
+      "confidence": "confidence は「自信」という名詞。She is confidence では「彼女は自信そのものだ」となってしまう。名詞を使うなら She has confidence ... のようにする。",
+      "confide": "confide は「打ち明ける」という動詞。She is confide という形にはできず、ここで必要な形容詞にもならない。"
+    }
   },
   {
     "id": "p5-bunpo-tokkyu-052",
@@ -584,7 +664,12 @@
     "answerIndex": 3,
     "explanation": "nor＋助動詞＋主語の倒置。正答：did he send",
     "translation": "彼は留守番電話にメッセージを残さず、私にテキストメッセージも送りませんでした。",
-    "tags": ["nor＋助動詞＋主語の倒置", "完成英文から推定"]
+    "tags": ["nor＋助動詞＋主語の倒置", "完成英文から推定"],
+    "choiceNotes": {
+      "did he sent": "倒置の did he まではよいが、did の後の動詞は原形にする。過去形 sent ではなく send が必要。",
+      "he did send": "否定の nor で「〜もしなかった」と節を続けるときは、助動詞を主語の前に出す。he did send の通常語順ではこの倒置がない。",
+      "he sent": "nor に続く節には否定に伴う倒置が必要。一般動詞の過去形は did＋主語＋動詞原形にして表す。"
+    }
   },
   {
     "id": "p5-bunpo-tokkyu-053",
@@ -606,7 +691,12 @@
     "answerIndex": 2,
     "explanation": "動名詞を含む名詞句・関係代名詞 who。正答：who",
     "translation": "はい。それは昇降装置を操作する従業員の必読資料です。",
-    "tags": ["動名詞を含む名詞句・関係代名詞 who", "完成英文から推定"]
+    "tags": ["動名詞を含む名詞句・関係代名詞 who", "完成英文から推定"],
+    "choiceNotes": {
+      "whom": "whom は関係詞節の目的語に使う。ここでは空所の直後が operate で、その動作をする主語が欠けているため、主格が必要。",
+      "whose": "whose は所有を表し、通常 whose job のように名詞と組む。直後の operate は動詞であり、whose operate とはできない。",
+      "where": "where は場所を表す関係副詞。先行詞 employees は人であり、さらに関係詞節内で必要なのは場所の副詞ではなく operate の主語。"
+    }
   },
   {
     "id": "p5-bunpo-tokkyu-055",
@@ -617,7 +707,12 @@
     "answerIndex": 2,
     "explanation": "even as 接続詞・過去完了の節。正答：had come",
     "translation": "いいえ、彼女はその会社での在籍期間が終わりを迎える時期にも、信頼される助言者であり続けました。",
-    "tags": ["even as 接続詞・過去完了の節", "完成英文から推定"]
+    "tags": ["even as 接続詞・過去完了の節", "完成英文から推定"],
+    "choiceNotes": {
+      "had coming": "完了形の had の後には過去分詞が必要。coming は現在分詞であり、had coming では述語を作れない。",
+      "has coming": "完了形の has の後には過去分詞が必要。has coming は成立せず、主節が過去の remained であることとも合わない。",
+      "had came": "come の活用は come–came–come。had の後で必要なのは過去分詞 come で、過去形 came は使わない。"
+    }
   },
   {
     "id": "p5-bunpo-tokkyu-056",
@@ -661,7 +756,12 @@
     "answerIndex": 1,
     "explanation": "前置詞句・並列の不定詞。正答：to submit",
     "translation": "詳細を確認したり受講申込書を提出したりするには、教育センターのウェブサイトをご覧ください。",
-    "tags": ["前置詞句・並列の不定詞", "完成英文から推定"]
+    "tags": ["前置詞句・並列の不定詞", "完成英文から推定"],
+    "choiceNotes": {
+      "submit to": "submit to an enrollment form となり、「申込書を提出する」という目的語の関係にならない。ここは to submit an enrollment form としてサイトを訪れる目的を表す。",
+      "submitted": "submitted は過去形・過去分詞で、サイトを訪れる目的を表せない。前置詞句 For further details に続けるなら、目的の不定詞 to submit が適切。",
+      "submitting": "動名詞 submitting は for submitting ... なら使えるが、この文の For further details and submitting ... は名詞句と動作の並列が不自然。出題では「詳細を得るため、また提出するために」と目的を表す to submit を選ぶ。"
+    }
   },
   {
     "id": "p5-bunpo-tokkyu-060",
@@ -672,7 +772,12 @@
     "answerIndex": 2,
     "explanation": "前置詞を伴う句動詞の受動態。正答：with",
     "translation": "いいえ、すべての操作上の指示は常に守られなければなりません。",
-    "tags": ["前置詞を伴う句動詞の受動態", "完成英文から推定"]
+    "tags": ["前置詞を伴う句動詞の受動態", "完成英文から推定"],
+    "choiceNotes": {
+      "for": "「指示を守る」は comply with the instructions という語法。受動態になっても with を残すので、for には替えられない。",
+      "by": "受動態だから機械的に by を置くわけではない。by は通常、行為者を示す。ここでは comply with の with が必要で、後ろの at all times も行為者ではない。",
+      "into": "comply は「〜に従う」の意味で with と結び付く。方向や変化を表す into ではこの語法にならない。"
+    }
   },
   {
     "id": "p5-bunpo-tokkyu-061",
@@ -683,7 +788,12 @@
     "answerIndex": 1,
     "explanation": "provided that＋条件節。正答：Provided that",
     "translation": "交通量が少ないままであれば、彼は11時ごろに到着します。",
-    "tags": ["provided that＋条件節", "完成英文から推定"]
+    "tags": ["provided that＋条件節", "完成英文から推定"],
+    "choiceNotes": {
+      "In spite of": "In spite of は前置詞句なので、後ろには名詞句が必要。traffic remains light という主語＋動詞を含む節はそのまま続けられない。",
+      "Despite": "Despite は前置詞で、後ろには名詞句や動名詞が必要。ここは traffic remains light という節を導く接続詞が必要。",
+      "During": "During は前置詞で「〜の間に」。後ろに主語＋動詞の節を直接置くことはできない。"
+    }
   },
   {
     "id": "p5-bunpo-tokkyu-062",
@@ -738,7 +848,12 @@
     "answerIndex": 3,
     "explanation": "help＋動詞原形・目的の不定詞。正答：prepare",
     "translation": "私たちは、年次点検に向けた財務記録の準備を手伝ってもらうために彼女を雇いました。",
-    "tags": ["help＋動詞原形・目的の不定詞", "完成英文から推定"]
+    "tags": ["help＋動詞原形・目的の不定詞", "完成英文から推定"],
+    "choiceNotes": {
+      "prepared": "この文の help の後には「何をするのを手伝うか」を表す動詞原形、または to不定詞が必要。prepared は過去形・過去分詞なので合わない。",
+      "preparation": "preparation は「準備」という名詞。help preparation our financial records では records を目的語として取る動詞がなく、つながらない。",
+      "prepares": "help＋動詞原形では、前の her が単数でも後ろの動詞に -s を付けない。prepares は述語の三人称単数形なので使えない。"
+    }
   },
   {
     "id": "p5-bunpo-tokkyu-067",
@@ -760,7 +875,12 @@
     "answerIndex": 3,
     "explanation": "as＋過去分詞（主語・beの省略）。正答：agreed",
     "translation": "昨日の電話で合意したとおり、試用機2台が金曜日に配送されます。",
-    "tags": ["as＋過去分詞（主語・beの省略）", "完成英文から推定"]
+    "tags": ["as＋過去分詞（主語・beの省略）", "完成英文から推定"],
+    "choiceNotes": {
+      "agreement": "agreement は「合意」という名詞。As agreement では「合意したとおり」という省略構文にならない。名詞を使うなら As per our agreement などにする。",
+      "agree": "agree は動詞原形。As agree では主語もなく、as was agreed の受動態の省略にもならない。",
+      "agreeing": "agreeing は能動の現在分詞。ここは「昨日の電話で合意されたとおり」という受動の意味であり、後ろの two trial units が合意するわけでもない。"
+    }
   },
   {
     "id": "p5-bunpo-tokkyu-069",
@@ -771,7 +891,12 @@
     "answerIndex": 2,
     "explanation": "attribute A to B・前置詞の語法。正答：to",
     "translation": "その会社は、従業員定着率の改善は柔軟な働き方のおかげだと考えています。",
-    "tags": ["attribute A to B・前置詞の語法", "完成英文から推定"]
+    "tags": ["attribute A to B・前置詞の語法", "完成英文から推定"],
+    "choiceNotes": {
+      "at": "「AをBのおかげだと考える」は attribute A to B。at は場所・時点などを示すが、この原因を示す語法では使わない。",
+      "for": "for は reason for などでは使うが、attribute A to B の to に置き換えることはできない。動詞ごとに前置詞の組み合わせが決まる。",
+      "with": "with は credit A with B などでは使うが、attribute で原因・要因を示すときは to を使う。"
+    }
   },
   {
     "id": "p5-bunpo-tokkyu-070",
@@ -782,7 +907,12 @@
     "answerIndex": 2,
     "explanation": "among＋最上級＋複数名詞。正答：adopters",
     "translation": "はい、彼女は私たちの組織でそのシステムを最も早く導入した人たちの一人でした。",
-    "tags": ["among＋最上級＋複数名詞", "完成英文から推定"]
+    "tags": ["among＋最上級＋複数名詞", "完成英文から推定"],
+    "choiceNotes": {
+      "adopter": "among は複数の人・ものからなる集団の中にいることを表す。「最も早い導入者たち」の集団なので、可算名詞 adopter は複数形にする。",
+      "adopt": "adopt は「導入する」という動詞。the earliest の後で人の集団を表す名詞が必要なので、動詞原形は置けない。",
+      "adoptive": "adoptive は「養子関係の」などを表す形容詞。この位置で必要なのは「導入者たち」という複数名詞であり、意味も品詞も合わない。"
+    }
   },
   {
     "id": "p5-bunpo-tokkyu-071",
@@ -793,7 +923,12 @@
     "answerIndex": 3,
     "explanation": "目的・問題への対処を表す address の語法。正答：address",
     "translation": "増え続ける家庭ごみに対処するため、収集能力を拡大しています。",
-    "tags": ["目的・問題への対処を表す address の語法", "完成英文から推定"]
+    "tags": ["目的・問題への対処を表す address の語法", "完成英文から推定"],
+    "choiceNotes": {
+      "addressing": "ここで to は「〜するために」という不定詞の印。前置詞の to ではないので、動名詞 addressing ではなく動詞原形を続ける。",
+      "addressable": "addressable は「対処可能な」などを表す形容詞。目的を表す to不定詞には動詞原形が必要。",
+      "addressed": "addressed は過去形・過去分詞。不定詞の to の直後には動詞原形が必要なので、この形は置けない。"
+    }
   },
   {
     "id": "p5-bunpo-tokkyu-072",
@@ -815,7 +950,12 @@
     "answerIndex": 3,
     "explanation": "compare A against B・前置詞の語法。正答：against",
     "translation": "それは日々の電力使用量を記録し、数値を設定済みの基準値と比較します。",
-    "tags": ["compare A against B・前置詞の語法", "完成英文から推定"]
+    "tags": ["compare A against B・前置詞の語法", "完成英文から推定"],
+    "choiceNotes": {
+      "underneath": "underneath は「〜の下に」という位置を表す。数値を基準値と照らし合わせるという compare の関係を表せない。",
+      "onto": "onto は「〜の上へ」という移動を表す。数値を基準値と比較するという意味では使わない。",
+      "among": "among は集団の「中で」を表すが、compare A against B の比較相手を導く前置詞にはならない。この文では単一の基準値との比較。"
+    }
   },
   {
     "id": "p5-bunpo-tokkyu-074",
@@ -826,7 +966,12 @@
     "answerIndex": 2,
     "explanation": "each＋単数名詞・受動態・所有格代名詞。正答：its",
     "translation": "それぞれの試料は、固有の温度条件に従って取り扱われます。",
-    "tags": ["each＋単数名詞・受動態・所有格代名詞", "完成英文から推定"]
+    "tags": ["each＋単数名詞・受動態・所有格代名詞", "完成英文から推定"],
+    "choiceNotes": {
+      "it": "it は主格・目的格の代名詞。後ろの specific temperature requirements を「その試料の」と限定するには所有格が必要。",
+      "their": "their は複数の対象などを受ける所有格。ここでは Each sample という単数の物を一つずつ受けるので、単数の物の所有格 its にする。",
+      "theirs": "theirs は「彼らのもの」という所有代名詞で、単独で名詞相当になる。theirs requirements のように名詞の前に置くことはできない。"
+    }
   },
   {
     "id": "p5-bunpo-tokkyu-075",
@@ -886,7 +1031,12 @@
     "answerIndex": 0,
     "explanation": "仮定法過去完了。正答：hadn't contacted",
     "translation": "彼女が間に合うように私に連絡してくれなかったら、私たちはその部屋を予約する機会を逃していたでしょう。",
-    "tags": ["仮定法過去完了", "完成英文から推定"]
+    "tags": ["仮定法過去完了", "完成英文から推定"],
+    "choiceNotes": {
+      "didn't contact": "ここは過去の連絡について事実と反対の仮定を述べ、would have missed で過去の結果を表す文。標準的な仮定法過去完了では if節も過去完了にし、単なる過去形にはしない。",
+      "hasn't contacted": "現在完了は現在までを基準にする形。ここではすでに起きた過去の連絡について反事実の仮定をするので、過去完了が必要。",
+      "wouldn't have contacted": "この通常の反事実条件文では、would have は結果を述べる主節で使う。if節には had＋過去分詞を置く。意志などを表す特殊な would の用法でもない。"
+    }
   },
   {
     "id": "p5-bunpo-tokkyu-080",
@@ -897,7 +1047,12 @@
     "answerIndex": 2,
     "explanation": "完了分詞構文 having＋過去分詞。正答：having translated",
     "translation": "彼女は国際的な顧客向けに何十冊もの技術マニュアルを翻訳しており、非常に経験豊富です。",
-    "tags": ["完了分詞構文 having＋過去分詞", "完成英文から推定"]
+    "tags": ["完了分詞構文 having＋過去分詞", "完成英文から推定"],
+    "choiceNotes": {
+      "having translate": "完了分詞構文は having＋過去分詞。translate は原形なので、having translate では完了を表せない。",
+      "to having translated": "この位置で to having translated を導く前置詞句や動詞はない。経験が豊富な理由・背景を分詞構文で補足するので、to を付けない。",
+      "has translated": "has translated は主語 she を必要とする述語動詞。前の独立した節とコンマだけで結ぶことはできず、and she has translated などが必要。"
+    }
   },
   {
     "id": "p5-bunpo-tokkyu-081",
@@ -941,7 +1096,12 @@
     "answerIndex": 3,
     "explanation": "Those＋現在分詞・受動不定詞。正答：Those",
     "translation": "そのプログラムへの参加選考に関心がある人は、短い志望理由書を提出してください。",
-    "tags": ["Those＋現在分詞・受動不定詞", "完成英文から推定"]
+    "tags": ["Those＋現在分詞・受動不定詞", "完成英文から推定"],
+    "choiceNotes": {
+      "It": "この文では「関心のある人々」が should submit の主語。It interested ... とすると interested を述語と読んでも should submit という別の述語が残り、文が成立しない。",
+      "That": "That は単数の指示代名詞で、ここで必要な「〜する人々」を表す用法にはならない。That interested ... では後ろの should submit につながる主語句を作れない。",
+      "This": "This は単数の指示代名詞であり、「関心のある人々」を表せない。This interested ... を節として読むと should submit と述語が重なってしまう。"
+    }
   },
   {
     "id": "p5-bunpo-tokkyu-085",
@@ -952,7 +1112,12 @@
     "answerIndex": 1,
     "explanation": "because of＋名詞・比較級の副詞・受動態。正答：more quickly",
     "translation": "まったくそのとおりです。その検索ツールのおかげで、以前より迅速に記録を見つけられます。",
-    "tags": ["because of＋名詞・比較級の副詞・受動態", "完成英文から推定"]
+    "tags": ["because of＋名詞・比較級の副詞・受動態", "完成英文から推定"],
+    "choiceNotes": {
+      "quicklier": "quickly の比較級は more quickly。通常 quicklier という形は使わない。形容詞 quick の比較級 quicker と区別する。",
+      "most quickly": "most quickly は最上級。「これまでよりも」と than で比較しているので、ここでは比較級が必要。",
+      "more quicker": "more と比較級 quicker を重ねた二重比較になっている。さらに、この文は located の様子を説明するので、副詞 quickly の比較級 more quickly が適切。"
+    }
   },
   {
     "id": "p5-bunpo-tokkyu-086",
@@ -974,7 +1139,12 @@
     "answerIndex": 2,
     "explanation": "be committed to＋動名詞（toは前置詞）。正答：reducing",
     "translation": "私たちは、再利用可能な容器と購買方法の改善を通じて、不要な廃棄物を削減することに取り組んでいます。",
-    "tags": ["be committed to＋動名詞（toは前置詞）", "完成英文から推定"]
+    "tags": ["be committed to＋動名詞（toは前置詞）", "完成英文から推定"],
+    "choiceNotes": {
+      "reduce": "be committed to の to は前置詞なので、後ろに動詞を続けるなら動名詞にする。原形 reduce ではつながらない。",
+      "reduced": "reduced は過去形・過去分詞。この文では「廃棄物を減らすことに取り組む」という能動の動作を表すので、前置詞 to の後に動名詞が必要。",
+      "to reduce": "直前にすでに前置詞 to があるため、committed to to reduce となってしまう。前置詞の後にこの to不定詞は置けない。"
+    }
   },
   {
     "id": "p5-bunpo-tokkyu-088",
@@ -1007,7 +1177,12 @@
     "answerIndex": 2,
     "explanation": "whenever＋節・句動詞 dispose of。正答：Whenever",
     "translation": "従業員は調理をする際はいつでも、作業台を清掃し、廃棄物を適切に処分しなければなりません。",
-    "tags": ["whenever＋節・句動詞 dispose of", "完成英文から推定"]
+    "tags": ["whenever＋節・句動詞 dispose of", "完成英文から推定"],
+    "choiceNotes": {
+      "During": "During は前置詞で、後ろには名詞句を取る。staff prepare food という節をそのまま続けることはできない。",
+      "Whereas": "Whereas は「一方で」と対照を表す接続詞。後ろに節を取れる点は正しいが、この文で言いたい「調理するたびに清掃が必要」という時の条件は表せない。",
+      "Despite": "Despite は前置詞で、主語＋動詞の節を直接続けられない。また「〜にもかかわらず」という逆接は、この調理時のルールの趣旨にも合わない。"
+    }
   },
   {
     "id": "p5-bunpo-tokkyu-091",
@@ -1018,7 +1193,12 @@
     "answerIndex": 0,
     "explanation": "too many＋可算名詞・to不定詞・未来受動態。正答：too many",
     "translation": "今週は処理すべき依頼が多すぎるため、一部の審査は来週の月曜日に実施されます。",
-    "tags": ["too many＋可算名詞・to不定詞・未来受動態", "完成英文から推定"]
+    "tags": ["too many＋可算名詞・to不定詞・未来受動態", "完成英文から推定"],
+    "choiceNotes": {
+      "too much": "much は不可算名詞の量を表す。requests は数えられる名詞の複数形なので、数の多さを表す many が必要。",
+      "too much of": "much は不可算名詞に使うため requests と合わない。さらに of を使うなら too many of the requests のように、限定された集合を示す形が必要。",
+      "much": "much は不可算名詞の量に使う語。可算の複数名詞 requests を修飾できず、処理しきれないほど多いという too の意味もない。"
+    }
   },
   {
     "id": "p5-bunpo-tokkyu-092",
@@ -1040,7 +1220,12 @@
     "answerIndex": 1,
     "explanation": "whether A or B を含む主語節・動詞の一致。正答：depends",
     "translation": "路線を追加するか既存のサービスを改善するかは、乗客アンケートの結果次第です。",
-    "tags": ["whether A or B を含む主語節・動詞の一致", "完成英文から推定"]
+    "tags": ["whether A or B を含む主語節・動詞の一致", "完成英文から推定"],
+    "choiceNotes": {
+      "depending": "depending は現在分詞であり、単独では Whether ... service という主語節の述語にならない。この文には別の主節の述語がない。",
+      "to depend": "to depend は不定詞で、主節の述語動詞にはならない。主語節に続く定形の動詞が必要。",
+      "depend": "Whether A or B という節全体が主語であり、一つの選択事項として単数扱いする。we に合わせるのではなく、depends とする。"
+    }
   },
   {
     "id": "p5-bunpo-tokkyu-094",
@@ -1051,7 +1236,12 @@
     "answerIndex": 1,
     "explanation": "as＋理由節・現在完了・未来進行形。正答：will be launching",
     "translation": "十分な実務経験を積んだので、彼女は3月に自分のデザイン事務所を開く予定です。",
-    "tags": ["as＋理由節・現在完了・未来進行形", "完成英文から推定"]
+    "tags": ["as＋理由節・現在完了・未来進行形", "完成英文から推定"],
+    "choiceNotes": {
+      "will launching": "助動詞 will の直後には動詞原形が必要。launching を直接置くことはできず、進行形なら be を挟む。",
+      "will be launch": "未来進行形は will be＋現在分詞。launch は原形なので、will be launch では能動の進行形にならない。",
+      "will have launching": "will have の後で未来完了にするなら過去分詞 launched が必要。完了進行形なら will have been launching のように been も必要。"
+    }
   },
   {
     "id": "p5-bunpo-tokkyu-095",
@@ -1062,7 +1252,12 @@
     "answerIndex": 3,
     "explanation": "although＋節・副詞修飾・間接疑問。正答：Although",
     "translation": "その工事によって道路状況は改善していますが、新ターミナルの開業はほぼ確実に遅れるでしょう。",
-    "tags": ["although＋節・副詞修飾・間接疑問", "完成英文から推定"]
+    "tags": ["although＋節・副詞修飾・間接疑問", "完成英文から推定"],
+    "choiceNotes": {
+      "During": "During は前置詞なので、the construction is improving ... という主語＋動詞の節を直接導けない。",
+      "Despite": "Despite は前置詞で、名詞句や動名詞を取る。節を使うには despite the fact that ... のような形が必要。",
+      "Because of": "Because of は前置詞句で、主語＋動詞の節を直接導けない。内容も「道路は改善するが開業は遅れる」という逆接なので、理由を表す語では合わない。"
+    }
   },
   {
     "id": "p5-bunpo-tokkyu-096",
@@ -1073,7 +1268,12 @@
     "answerIndex": 0,
     "explanation": "more＋比較表現・thanによる比較。正答：clearer",
     "translation": "彼らは、前回私たちが提示したものより詳細な日程表と、予想費用についてのより明確な説明を求めました。",
-    "tags": ["more＋比較表現・thanによる比較", "完成英文から推定"]
+    "tags": ["more＋比較表現・thanによる比較", "完成英文から推定"],
+    "choiceNotes": {
+      "clear": "後ろの than we provided last time が比較の基準を示している。原級 clear だけでは「前回より明確な」という比較を表せない。",
+      "most clear": "most clear は最上級に相当する形。ここは than に続く前回との比較なので、比較級 clearer が必要。",
+      "clearest": "clearest は最上級で「最も明確な」。than を使って前回より明確だと述べるこの文では比較級を使う。"
+    }
   },
   {
     "id": "p5-bunpo-tokkyu-097",
@@ -1095,7 +1295,12 @@
     "answerIndex": 0,
     "explanation": "must be＋過去分詞・accompanied by。正答：by",
     "translation": "アクセス申請には、上司が署名した書簡を添付しなければなりません。",
-    "tags": ["must be＋過去分詞・accompanied by", "完成英文から推定"]
+    "tags": ["must be＋過去分詞・accompanied by", "完成英文から推定"],
+    "choiceNotes": {
+      "to": "「書簡が添えられる」は be accompanied by a letter という語法。to はこの受動態で添付物を導く前置詞にはならない。",
+      "of": "be accompanied by が「〜を伴う」という形。of は名詞の所属などを示すが、この動詞の受動態で by の代わりには使えない。",
+      "among": "among は「複数のものの中に」を表す。この文は1通の署名入り書簡を申請に添える関係なので、意味も語法も合わない。"
+    }
   },
   {
     "id": "p5-bunpo-tokkyu-099",
@@ -1117,7 +1322,12 @@
     "answerIndex": 3,
     "explanation": "副詞の比較級 more＋副詞＋than。正答：more rapidly",
     "translation": "はい。予報では、気温は通常より速いペースで上昇するとされています。",
-    "tags": ["副詞の比較級 more＋副詞＋than", "完成英文から推定"]
+    "tags": ["副詞の比較級 more＋副詞＋than", "完成英文から推定"],
+    "choiceNotes": {
+      "more rapid": "rapid は形容詞なので、動詞 rise の速さを説明できない。「より急速に上がる」には副詞 rapidly の比較級が必要。",
+      "most rapidly": "most rapidly は副詞の最上級。この文は than usual で普段と比較するので、比較級を使う。",
+      "rapidity": "rapidity は「速さ」という名詞。rise の動作を直接修飾する働きはなく、than と組んだ比較級にもならない。"
+    }
   },
   {
     "id": "p5-bunpo-tokkyu-101",
@@ -1139,7 +1349,12 @@
     "answerIndex": 1,
     "explanation": "同格・one of the＋最上級＋複数名詞・主語の一致。正答：stays",
     "translation": "はい。その地区でも特に繁盛している店の一つであるペーパー・ハーバーは、毎晩9時まで営業しています。",
-    "tags": ["同格・one of the＋最上級＋複数名詞・主語の一致", "完成英文から推定"]
+    "tags": ["同格・one of the＋最上級＋複数名詞・主語の一致", "完成英文から推定"],
+    "choiceNotes": {
+      "to stay": "to stay は不定詞。この文は Paper Harbor を主語とする述語が必要なので、不定詞だけでは文が完成しない。",
+      "staying": "staying は現在分詞。進行形なら is staying のように be動詞が必要で、staying だけでは主節の述語にならない。",
+      "stay": "主語は単数の店名 Paper Harbor。挿入された shops に引かれて複数扱いにせず、現在形の動詞には -s を付ける。"
+    }
   },
   {
     "id": "p5-bunpo-tokkyu-103",
@@ -1150,7 +1365,12 @@
     "answerIndex": 1,
     "explanation": "所有格の関係代名詞 whose。正答：whose",
     "translation": "協会は、今後2週間以内に購読期限が切れる会員に連絡します。",
-    "tags": ["所有格の関係代名詞 whose", "完成英文から推定"]
+    "tags": ["所有格の関係代名詞 whose", "完成英文から推定"],
+    "choiceNotes": {
+      "who": "who は人を受ける主格の関係代名詞だが、この関係詞節では subscriptions がすでに expire の主語。「会員の購読」という所有関係を示す語が必要。",
+      "whom": "whom は人を受ける目的格。後ろの subscriptions expire は主語＋動詞がそろっており、目的語ではなく subscriptions を限定する所有格が必要。",
+      "which": "which は物を受ける関係代名詞で、先行詞 members は人。また、この位置では「その会員の購読」という所有関係も表せない。"
+    }
   },
   {
     "id": "p5-bunpo-tokkyu-104",
@@ -1172,7 +1392,12 @@
     "answerIndex": 0,
     "explanation": "副詞 therefore・alternatively・時の節（長文）。正答：therefore",
     "translation": "したがって、その機器が入手可能になり次第、あなたに発送します。",
-    "tags": ["副詞 therefore・alternatively・時の節（長文）", "完成英文から推定"]
+    "tags": ["副詞 therefore・alternatively・時の節（長文）", "完成英文から推定"],
+    "choiceNotes": {
+      "unless": "unless は「〜でない限り」という接続詞で、通常は節を導く。will と send の間で、結果を示す副詞として置くことはできない。",
+      "despite": "despite は名詞句などを取る前置詞。will と send の間で単独の副詞として働く語ではない。",
+      "whereas": "whereas は対照を表す接続詞で、節と節を結ぶ。ここは will と send の間に入る副詞の位置なので合わない。"
+    }
   },
   {
     "id": "p5-bunpo-tokkyu-106",
@@ -1183,7 +1408,12 @@
     "answerIndex": 1,
     "explanation": "分詞修飾・rather than・結果の分詞構文（長文）。正答：considered",
     "translation": "従来の市場調査よりも有用だと考えられたその意見を受けて、いくつかの店舗が商品を扱うことを決め、その結果メーカーは四半期目標を予定より早く達成できました。",
-    "tags": ["分詞修飾・rather than・結果の分詞構文（長文）", "完成英文から推定"]
+    "tags": ["分詞修飾・rather than・結果の分詞構文（長文）", "完成英文から推定"],
+    "choiceNotes": {
+      "consider": "consider は動詞原形。この挿入部分では comments が「有用だと評価される」という受動の修飾が必要で、原形をそのまま置くことはできない。",
+      "considering": "considering は能動の現在分詞で、comments 自体が何かを評価するという関係になってしまう。「意見が有用だと考えられる」という受動の意味と合わない。",
+      "consideration": "consideration は「検討・考慮」という名詞。consideration more useful ... では比較表現を補語に取る受動の修飾句を作れない。"
+    }
   },
   {
     "id": "p5-bunpo-tokkyu-107",
@@ -1194,7 +1424,12 @@
     "answerIndex": 0,
     "explanation": "接続副詞 however・while・look forward to doing（長文）。正答：However",
     "translation": "しかし、その訪問は金曜日に変更されたので、木曜日の正午前も都合がつきます。",
-    "tags": ["接続副詞 however・while・look forward to doing（長文）", "完成英文から推定"]
+    "tags": ["接続副詞 however・while・look forward to doing（長文）", "完成英文から推定"],
+    "choiceNotes": {
+      "Unless": "Unless は条件節を導く接続詞であり、直後をコンマで区切って単独の接続副詞として使うことはできない。",
+      "Although": "Although は主語＋動詞の節を導く接続詞。Although, that visit ... のように直後をコンマで切って「しかし」の意味で置くことはできない。",
+      "Despite": "Despite は前置詞なので、名詞句などの目的語が必要。直後のコンマで切って単独の接続副詞としては使えない。"
+    }
   },
   {
     "id": "p5-bunpo-tokkyu-108",
@@ -1227,7 +1462,12 @@
     "answerIndex": 2,
     "explanation": "mandate that＋原形受動・in accordance with（長文）。正答：be inspected",
     "translation": "最近制定された自治体の規則では、すべての非常口の照明を年に2回点検することが求められています。",
-    "tags": ["mandate that＋原形受動・in accordance with（長文）", "完成英文から推定"]
+    "tags": ["mandate that＋原形受動・in accordance with（長文）", "完成英文から推定"],
+    "choiceNotes": {
+      "are inspecting": "are inspecting は能動の進行形で「照明が点検している」という関係になる。ここは点検される受動態が必要で、要求の that節では動詞原形を使う。",
+      "be inspecting": "be inspecting は原形を使っていても能動の進行形。照明は点検する側ではなく点検される側なので、be＋過去分詞の受動態にする。",
+      "to inspect": "requires that に続く節には主語 all emergency exit lights と述語が必要。不定詞 to inspect はこの節の述語にならず、照明が点検するという能動の意味も不適切。"
+    }
   },
   {
     "id": "p5-bunpo-tokkyu-111",
@@ -1238,7 +1478,12 @@
     "answerIndex": 0,
     "explanation": "moreover・過去分詞修飾・judging by（長文）。正答：Moreover",
     "translation": "さらに、各売上の一部は、都市の緑地を再生する団体の支援に充てられます。",
-    "tags": ["moreover・過去分詞修飾・judging by（長文）", "完成英文から推定"]
+    "tags": ["moreover・過去分詞修飾・judging by（長文）", "完成英文から推定"],
+    "choiceNotes": {
+      "Unless": "Unless は「〜でない限り」という接続詞。直後にコンマを置いて単独で前文への追加情報を導く副詞としては使えない。",
+      "Whereas": "Whereas は対照を表す接続詞で、主語＋動詞の節を導く。Whereas, と直後をコンマで切って単独の接続副詞にすることはできない。",
+      "Despite": "Despite は前置詞で、後ろに名詞句などを必要とする。Despite, のように単独で追加情報を導く使い方はできない。"
+    }
   },
   {
     "id": "p5-bunpo-tokkyu-112",
@@ -1249,7 +1494,12 @@
     "answerIndex": 1,
     "explanation": "once＋現在完了・be free to do。正答：have completed",
     "translation": "職員が設備の点検を終えると、来場者は自由に建物に入れます。",
-    "tags": ["once＋現在完了・be free to do", "完成英文から推定"]
+    "tags": ["once＋現在完了・be free to do", "完成英文から推定"],
+    "choiceNotes": {
+      "have complete": "現在完了は have＋過去分詞。complete は原形なので、have complete では完了形にならない。",
+      "have completing": "完了形の have の後には過去分詞 completed が必要。進行形なら have been completing のように been も必要になる。",
+      "has completed": "文法的に不正解とは断定できない。staff は集合名詞で、職員を複数として見るなら have completed、組織の一団として単数扱いするなら has completed も成立する。この文だけでは単数扱いを除外できない。"
+    }
   },
   {
     "id": "p5-bunpo-tokkyu-113",
@@ -1282,7 +1532,12 @@
     "answerIndex": 1,
     "explanation": "since＋過去形・現在完了進行形。正答：have been handling",
     "translation": "チームリーダーが別の支店に異動して以来、代理の人たちが日々の日程調整業務の大半を担当しています。",
-    "tags": ["since＋過去形・現在完了進行形", "完成英文から推定"]
+    "tags": ["since＋過去形・現在完了進行形", "完成英文から推定"],
+    "choiceNotes": {
+      "having handled": "having handled は完了分詞であり、それだけでは his deputies の述語にならない。Since節の後に必要なのは主節の定形の動詞。",
+      "have been handle": "完了進行形は have been＋現在分詞。handle は原形なので、have been handle では成立しない。",
+      "has been handling": "主語 his deputies は複数。単数の team leader は Since節の主語なので、それに引かれて has にせず have を使う。"
+    }
   },
   {
     "id": "p5-bunpo-tokkyu-116",
@@ -1304,7 +1559,12 @@
     "answerIndex": 0,
     "explanation": "be capable of＋動名詞・twice＋名詞。正答：of",
     "translation": "それは旧型機器の2倍の速度でファイルをスキャンできます。",
-    "tags": ["be capable of＋動名詞・twice＋名詞", "完成英文から推定"]
+    "tags": ["be capable of＋動名詞・twice＋名詞", "完成英文から推定"],
+    "choiceNotes": {
+      "for": "「〜する能力がある」は be capable of doing という語法。for ではなく of と組み合わせる。",
+      "to": "capable は of と組み合わせ、動作は動名詞にする。capable to scanning は不可で、capable to do という形もこの語法では使わない。",
+      "with": "with は手段や付随を表せるが、be capable of doing の能力の対象を導く of には置き換えられない。"
+    }
   },
   {
     "id": "p5-bunpo-tokkyu-118",
@@ -1348,7 +1608,12 @@
     "answerIndex": 3,
     "explanation": "when＋現在形・未来進行形・where。正答：will be waiting",
     "translation": "正門に着いたら、彼女は左に曲がってサービスエリアに入るとよいでしょう。そこでは技術者が彼女を待っているはずです。",
-    "tags": ["when＋現在形・未来進行形・where", "完成英文から推定"]
+    "tags": ["when＋現在形・未来進行形・where", "完成英文から推定"],
+    "choiceNotes": {
+      "will have waiting": "will have の後で完了形を作るには過去分詞が必要。進行も表すなら will have been waiting となり、will have waiting では成立しない。",
+      "will be wait": "will be の後で進行形を作るには現在分詞 waiting が必要。原形 wait は置けない。",
+      "will waiting": "助動詞 will の後には動詞原形が必要なので、waiting を直接置けない。進行形では原形 be を挟む。"
+    }
   },
   {
     "id": "p5-bunpo-tokkyu-122",
@@ -1370,7 +1635,12 @@
     "answerIndex": 0,
     "explanation": "as if＋仮定法・so often that。正答：were",
     "translation": "彼は地元チームと何度も一緒に働いてきたため、単なる訪問者なのに、まるで正式な職員であるかのように振る舞います。",
-    "tags": ["as if＋仮定法・so often that", "完成英文から推定"]
+    "tags": ["as if＋仮定法・so often that", "完成英文から推定"],
+    "choiceNotes": {
+      "being": "being は現在分詞で、as if he being ... では節の述語にならない。ここは「実際は違うのに、まるで正式な一員のように」という仮定を表す定形の be動詞が必要。",
+      "be": "be は原形。この as if節は要求・提案の that節ではなく、原形を使う位置ではない。現実と異なる現在の状態なので仮定法の were を用いる。",
+      "been": "been は過去分詞で、単独では he の述語にならない。完了形なら had been などの助動詞が必要だが、この文は現在の状態についての反事実の仮定。"
+    }
   },
   {
     "id": "p5-bunpo-tokkyu-124",
@@ -1381,7 +1651,12 @@
     "answerIndex": 1,
     "explanation": "as＋過去分詞（省略）。正答：scheduled",
     "translation": "はい、雨にもかかわらず、公演は予定どおり土曜日の夜10時に終了しました。",
-    "tags": ["as＋過去分詞（省略）", "完成英文から推定"]
+    "tags": ["as＋過去分詞（省略）", "完成英文から推定"],
+    "choiceNotes": {
+      "scheduling": "scheduling は能動の現在分詞。「公演が予定する」のではなく「公演が予定されていたとおり」なので、受動を表す過去分詞が必要。",
+      "schedules": "schedules は三人称単数現在形や複数名詞。as schedules では「予定されていたとおり」という主語・be動詞を省いた受動の形にならない。",
+      "schedule": "schedule は動詞原形や名詞。as it was scheduled に相当する省略表現には過去分詞が必要で、原形や名詞をそのまま置くことはできない。"
+    }
   },
   {
     "id": "p5-bunpo-tokkyu-125",
